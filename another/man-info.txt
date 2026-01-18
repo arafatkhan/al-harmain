@@ -1,0 +1,122 @@
+You are a senior front-end engineer and UI/UX designer.
+
+Build a **modern, fully responsive restaurant website** using **pure HTML, CSS, and vanilla JavaScript** (no frameworks, no libraries except Font Awesome and Google Fonts).
+
+### Restaurant Details
+
+* Name: **Al-Harmain Restaurant**
+* Type: African Restaurant
+* Address: **42 Upton Ln, London E7 9LN, United Kingdom**
+* Phone: **+44 20 3935 3142**
+* Services: Dine-in & Takeaway
+* Price range: £10–£20
+* Google rating: 4.9 (80 reviews)
+
+### Project Structure (Important)
+
+* 
+* 
+
+
+### Core Requirements
+
+1. Single-page layout
+2. Clean, modern UI with a premium restaurant feel
+3. Fully responsive (mobile, tablet, desktop)
+4. Smooth hover effects and subtle animations
+5. Use modern CSS (Flexbox/Grid)
+
+### Sections to Include
+
+#### 1. Hero Section
+
+* Restaurant name
+* Short tagline
+* Call-to-action buttons (Call Now, Order via WhatsApp),
+*use nice grident color in background
+
+#### 2. About Section
+
+* Short SEO-friendly description of the restaurant
+
+#### 3. Menu Section (Card Layout)
+
+**Main Dishes**
+
+* Baris and Chicken – £11.81
+  A comforting blend of rice and tender chicken.
+* Basto and Chicken – £11.81
+  Savory spaghetti with slow-cooked chicken.
+* Baris and Suqaar – £13.65
+  Rice with marinated beef cubes.
+* Basto and Suqaar – £13.65
+  Spaghetti with marinated beef cubes.
+* Basto and Hilib – £15.75
+  Spaghetti with marinated slow-cooked lamb.
+* Baris and Hilib – £17.06
+  Rice with marinated slow-cooked lamb.
+
+**Platters**
+
+* Baris and Hilib Platter for 3 – £39.38
+  Rice with 2 marinated lamb and 1 chicken.
+* Federation Platter for 3 – £39.38
+  Half rice & half spaghetti with lamb and chicken.
+
+**Drinks**
+
+* Water 330ml – £1.58
+* Mango Lassi 330ml – £4.20
+* Shani Bottle 500ml – £1.58
+* Mirinda Orange Glass Bottle 250ml – £1.58
+* Mirinda Orange Bottle 500ml – £1.58
+
+#### 4. Gallery Section (Very Important)
+
+* Create a **Gallery section**
+* Display images in a **responsive grid layout**
+* Use images ONLY from the local **`/images` folder**
+* Add:
+
+  * Hover zoom effect
+  * Soft shadow
+  * Rounded corners
+* Images should open in a **simple lightbox modal** on click (pure JavaScript, no libraries)
+* Example image usage:
+
+  ```html
+  <img src="images/gallery1.jpg" alt="Restaurant Food">
+  ```
+
+#### 5. Why Choose Us Section
+
+* Animated icons (fresh food, dine-in, takeaway, location)
+
+#### 6. Location Section
+
+* Embedded Google Map for:
+  **42 Upton Ln, London E7 9LN, United Kingdom**
+
+#### 7. Footer
+
+* Address
+* Phone number
+* Copyright
+
+### Floating WhatsApp Button (Critical)
+
+* Fixed bottom-right floating WhatsApp button
+* On click, open WhatsApp chat with:
+  **+442039353142**
+* Pre-filled message:
+
+  ```
+  Hello Al-Harmain Restaurant 👋
+  I would like to know:
+  1) Today's special
+  2) Table availability
+  3) Takeaway order
+  Thank you!
+  ```
+
+
